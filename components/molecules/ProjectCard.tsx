@@ -32,7 +32,11 @@ export function ProjectCard({
         <span>case_study()</span>
       </div>
 
-      <Link href={`/projects/${slug}`} aria-label={`View ${title} case study`}>
+      <Link
+        href={`/projects/${slug}`}
+        className="project-card-media"
+        aria-label={`View ${title} case study`}
+      >
         <div className="project-screenshot-frame">
           {screenshot ? (
             <Image
@@ -51,45 +55,47 @@ export function ProjectCard({
         </div>
       </Link>
 
-      <div>
-        <h3>
-          <Link href={`/projects/${slug}`}>{title}</Link>
-        </h3>
-        <p>{summary}</p>
-      </div>
+      <div className="project-card-body">
+        <div className="project-card-heading">
+          <h3>
+            <Link href={`/projects/${slug}`}>{title}</Link>
+          </h3>
+          <p>{summary}</p>
+        </div>
 
-      <ul aria-label={`${title} technology stack`}>
-        {stack.map((item) => (
-          <li key={item}>
-            <TechIcon name={item} />
-            <span>-</span>
-            {item}
-          </li>
-        ))}
-      </ul>
+        <ul aria-label={`${title} technology stack`}>
+          {stack.map((item) => (
+            <li key={item}>
+              <TechIcon name={item} />
+              <span>-</span>
+              {item}
+            </li>
+          ))}
+        </ul>
 
-      <div className="project-card-actions">
-        <Link href={`/projects/${slug}`} className="project-card-link">
-          View case study <span>↗</span>
-        </Link>
-        {github.status === "public" ? (
-          <a
-            href={github.url}
-            className="project-card-link"
-            target="_blank"
-            rel="noreferrer"
-          >
-            View GitHub <span>↗</span>
-          </a>
-        ) : (
-          <span
-            className="project-card-github-unavailable"
-            aria-label={githubLabel}
-            aria-disabled="true"
-          >
-            {githubLabel}
-          </span>
-        )}
+        <div className="project-card-actions">
+          <Link href={`/projects/${slug}`} className="project-card-link">
+            View case study <span>↗</span>
+          </Link>
+          {github.status === "public" ? (
+            <a
+              href={github.url}
+              className="project-card-link"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View GitHub <span>↗</span>
+            </a>
+          ) : (
+            <span
+              className="project-card-github-unavailable"
+              aria-label={githubLabel}
+              aria-disabled="true"
+            >
+              {githubLabel}
+            </span>
+          )}
+        </div>
       </div>
     </article>
   );

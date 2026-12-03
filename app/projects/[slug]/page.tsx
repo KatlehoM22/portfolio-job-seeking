@@ -42,7 +42,7 @@ export default async function ProjectDetailPage({ params }: Props) {
   const { Content } = project;
 
   return (
-    <main className="space-y-8">
+    <main>
       <SectionTitle
         eyebrow="Case Study"
         title={project.meta.title}

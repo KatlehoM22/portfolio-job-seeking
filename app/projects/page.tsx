@@ -14,7 +14,7 @@ export default async function ProjectsPage() {
   const projects = await getProjectSummaries();
 
   return (
-    <main className="space-y-8">
+    <main>
       <SectionTitle
         eyebrow="Projects"
         title="Projects I am proud of"

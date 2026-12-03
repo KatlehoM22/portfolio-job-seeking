@@ -106,7 +106,7 @@ const skillIcons: Record<string, IconType> = {
 
 export default function SkillsPage() {
   return (
-    <main className="space-y-8">
+    <main>
       <SectionTitle
         eyebrow="Skills"
         title="Tools and practices I ship with"
@@ -117,7 +117,7 @@ export default function SkillsPage() {
         {skillGroups.map((group) => (
           <section
             key={group.area}
-            className="tech-panel rounded-lg p-5"
+            className="skill-group tech-panel rounded-lg p-5"
           >
             <h2 className="tech-label text-[0.74rem] font-semibold text-primary">{group.area}</h2>
             <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
@@ -137,7 +137,7 @@ export default function SkillsPage() {
         ))}
       </div>
 
-      <section className="space-y-4">
+      <section className="certificates-section space-y-4">
         <div>
           <p className="section-index">CERTIFICATES</p>
           <h2 className="mt-3 text-2xl font-semibold tracking-tight text-foreground">

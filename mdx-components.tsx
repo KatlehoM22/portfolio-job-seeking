@@ -7,16 +7,30 @@ import {
 export function useMDXComponents(components: MDXComponents): MDXComponents {
   return {
     h1: ({ children }) => (
-      <h1 className="text-2xl font-bold tracking-tight text-foreground">{children}</h1>
+      <h1 className="case-study-heading text-2xl font-semibold tracking-tight text-foreground">
+        {children}
+      </h1>
     ),
     h2: ({ children }) => (
-      <h2 className="tech-label text-[0.78rem] font-bold text-primary">{children}</h2>
+      <h2 className="case-study-section-label tech-label text-[0.78rem] font-semibold text-primary">
+        {children}
+      </h2>
+    ),
+    h3: ({ children }) => (
+      <h3 className="case-study-subheading text-lg font-semibold tracking-tight text-foreground">
+        {children}
+      </h3>
     ),
     p: ({ children }) => (
-      <p className="text-sm leading-7 text-muted-foreground sm:text-base">{children}</p>
+      <p className="case-study-paragraph text-sm leading-7 text-muted-foreground sm:text-base">
+        {children}
+      </p>
+    ),
+    strong: ({ children }) => (
+      <strong className="font-semibold text-foreground">{children}</strong>
     ),
     ul: ({ children }) => (
-      <ul className="list-disc space-y-1 pl-5 text-sm text-muted-foreground sm:text-base">
+      <ul className="case-study-list list-disc space-y-1 pl-5 text-sm text-muted-foreground sm:text-base">
         {children}
       </ul>
     ),

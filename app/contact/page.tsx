@@ -14,7 +14,7 @@ export const metadata = createPageMetadata({
 
 export default function ContactPage() {
   return (
-    <main className="space-y-6">
+    <main>
       <SectionTitle
         eyebrow="Contact"
         title="Let us build something useful"
@@ -37,7 +37,7 @@ export default function ContactPage() {
               <FiMail className="h-4 w-4 text-primary" aria-hidden="true" />
               <span>
                 <span className="tech-label text-primary">Email</span> -{" "}
-                <a className="hover:text-primary" href={SITE.socials.email}>
+                <a className="contact-email hover:text-primary" href={SITE.socials.email}>
                   katlehomakoro07@gmail.com
                 </a>
               </span>

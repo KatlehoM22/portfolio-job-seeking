@@ -5,9 +5,9 @@ import { SiMdx, SiNextdotjs, SiTailwindcss, SiTypescript } from "react-icons/si"
 
 export function Footer() {
   return (
-    <footer className="mt-12 border-t border-border/80">
-      <div className="flex w-full flex-wrap items-center justify-between gap-3 px-[var(--space-page-x)] py-7 text-sm text-muted-foreground">
-        <p className="flex flex-wrap items-center gap-2">
+    <footer>
+      <div className="footer-inner">
+        <p className="footer-brand">
           <span className="tech-label text-[0.72rem] text-foreground">{SITE.name}</span>{" "}
           <span className="text-primary"> {"//"} </span>Built with
           <span className="inline-flex items-center gap-1 text-primary" aria-label="Build stack icons">
@@ -17,7 +17,7 @@ export function Footer() {
             <SiMdx className="h-3.5 w-3.5" aria-hidden="true" />
           </span>
         </p>
-        <p className="tech-label inline-flex items-center text-[0.65rem]">
+        <p className="footer-meta tech-label">
           <FiMapPin className="mr-1.5 h-3.5 w-3.5 text-primary" aria-hidden="true" />
           Johannesburg, ZA <span className="status-dot" /> Available
         </p>

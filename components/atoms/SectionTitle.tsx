@@ -6,9 +6,10 @@ type SectionTitleProps = {
 
 export function SectionTitle({ eyebrow, title, description }: SectionTitleProps) {
   return (
-    <div className="space-y-3 rise-in">
+    <div className="section-title rise-in">
       {eyebrow ? (
-        <p className="tech-label text-[0.68rem] font-semibold text-primary">
+        <p className="section-eyebrow tech-label text-[0.68rem] font-semibold text-primary">
+          <span className="eyebrow-mark" aria-hidden="true" />
           {"//"} {eyebrow}
         </p>
       ) : null}

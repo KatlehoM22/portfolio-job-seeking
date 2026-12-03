@@ -34,7 +34,7 @@ export default function AboutPage() {
   ];
 
   return (
-    <main className="space-y-8">
+    <main>
       <SectionTitle
         eyebrow="About"
         title={`${SITE.name} - Software Developer`}
@@ -42,8 +42,8 @@ export default function AboutPage() {
       />
 
       <section className="about-profile-grid">
-        <article className="tech-panel rounded-lg p-6">
-          <h2 className="text-lg font-semibold tracking-tight text-foreground">
+        <article className="about-copy tech-panel rounded-lg p-6">
+          <h2 className="about-heading text-lg font-semibold tracking-tight text-foreground">
             Professional profile
           </h2>
           <p className="mt-3 max-w-3xl text-sm leading-7 text-muted-foreground sm:text-base">
@@ -61,7 +61,7 @@ export default function AboutPage() {
           </p>
         </article>
 
-        <aside className="profile-photo-card tech-panel rounded-lg p-4" aria-label="Professional profile photo">
+        <aside className="profile-photo-card about-photo" aria-label="Professional profile photo">
           <div className="profile-photo-frame">
             <Image 
               src="/katleho_profile.jpg" 
@@ -80,15 +80,15 @@ export default function AboutPage() {
         </aside>
       </section>
 
-      <section className="space-y-4">
-        <h2 className="text-lg font-semibold tracking-tight text-foreground">
+      <section className="about-strengths space-y-4">
+        <h2 className="about-heading text-lg font-semibold tracking-tight text-foreground">
           What I bring to development teams
         </h2>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="strengths-grid grid gap-4 md:grid-cols-3">
           {strengths.map((item) => (
             <article
               key={item.title}
-              className="tech-panel rounded-lg p-5"
+              className="strength-item tech-panel rounded-lg p-5"
             >
               <div className="flex items-center gap-2 text-primary">
                 <item.icon className="h-4 w-4" aria-hidden="true" />

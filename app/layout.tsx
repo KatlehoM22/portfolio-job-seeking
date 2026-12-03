@@ -44,6 +44,20 @@ export default function RootLayout({
   return (
     <html lang="en-ZA" data-scroll-behavior="smooth" data-theme="dark" suppressHydrationWarning>
       <head>
+        <link
+          rel="preload"
+          href="/fonts/familjen-grotesk-latin.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="preload"
+          href="/fonts/ibm-plex-mono-400-latin.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="bg-background text-foreground antialiased">

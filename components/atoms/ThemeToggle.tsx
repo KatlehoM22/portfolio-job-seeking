@@ -40,7 +40,10 @@ export function ThemeToggle() {
       aria-pressed={theme === "light"}
       title={`Switch to ${nextTheme} mode`}
     >
-      {theme === "dark" ? "Dark-mode is Dev-mode" : "Light-mode Attracts Bugs"}
+      <span className="theme-toggle-indicator" aria-hidden="true" />
+      <span className="theme-toggle-label">
+        {theme === "dark" ? "Dark-mode is Dev-mode" : "Light-mode Attracts Bugs"}
+      </span>
     </button>
   );
 }

@@ -23,10 +23,13 @@ export default async function Home() {
         <div className="hero-orbit hero-orbit-one" />
         <div className="hero-orbit hero-orbit-two" />
         <div className="hero-content rise-in">
-          <ThemeToggle />
-          <p className="hero-kicker"><span>{"//"}</span> HELLO, WORLD</p>
+          <div className="hero-topline">
+            <p className="hero-kicker"><span>{"//"}</span> HELLO, WORLD</p>
+            <ThemeToggle />
+          </div>
           <h1 className="hero-title">
-            I&apos;m <span>{SITE.name}</span>
+            <span className="hero-title-greeting">I&apos;m</span>{" "}
+            <span className="hero-title-name">{SITE.name}</span>
           </h1>
           <p className="hero-role"><span>&gt;</span> Junior Software Developer<span className="cursor">_</span></p>
           <p className="hero-summary">{SITE.summary}</p>
@@ -57,7 +60,7 @@ export default async function Home() {
           <h2>Building useful software,<br /><span>one clear decision at a time.</span></h2>
           <Link href={ROUTES.about} className="text-link">More about me <span>↗</span></Link>
         </div>
-        <aside className="home-profile-card tech-panel p-4" aria-label="AI profile picture">
+        <aside className="home-profile-card" aria-label="AI profile picture">
           <div className="profile-photo-frame">
             <Image
               src="/AI_profile.png"
